@@ -14,11 +14,12 @@ Each lab focuses on hands-on configuration, verification, troubleshooting, and t
 
 ### 02 - Routing
 
-- Lab 02: Static Routing Between Two Networks (planned)
+- [Lab 02: Static Routing Between Two Networks](02-routing/02-static-routing/README.md)
+- [Lab 03: OSPF Dynamic Routing](02-routing/03-ospf-routing/README.md)
 
 ### 03 - Network Security
 
-- Labs to be added.
+- [Lab: Port Security and Secure Remote Management (SSH)](03-network-security/01-port-security-ssh/README.md)
 
 ### 04 - Linux Administration
 
@@ -31,6 +32,10 @@ Each lab focuses on hands-on configuration, verification, troubleshooting, and t
 ### 06 - Monitoring and Troubleshooting
 
 - Labs to be added.
+
+### 07 - Network Services
+
+- [Lab 04: DHCP and DNS with DHCP Relay](07-network-services/01-dhcp-dns-relay/README.md)
 
 ## Technologies
 
